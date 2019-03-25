@@ -1,7 +1,7 @@
 In sprint one Review meeting we will demonstrate the following:
 1. Present the Neo4j graph with seed data
 2. Demo of Dialogflow
-3. BotService basic implementation (Storing questions in mongo and publish to Kafka with UI)
-4. Manual Answer Service consuming questions from Kafka and storing in mongo
-5. Demo of recast
-6. UserService for registration
+3. User submitting search query, query is stored in database of both botservice and manualansweringservice 
+4. Demo of recast
+5. UserService for registration
+6. Demo on 3 and 5 will be done on AWS
