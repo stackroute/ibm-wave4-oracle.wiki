@@ -1,15 +1,34 @@
-Query{
-question:string,
-answer:string
-}
+## Query{
 
-Status{
-accepted: boolean,
-answered: boolean
-}
+## question:string,
 
-RequestBody data model
-{
-Query : object,
-Status : object
-}
+
+## answer:string
+
+
+## }
+
+## Status{
+
+
+## accepted: boolean,
+
+
+## answered: boolean
+
+
+## }
+
+## RequestBody data model
+
+
+## {
+
+
+## Query : object,
+
+
+## Status : object
+
+
+## }
