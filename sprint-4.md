@@ -4,5 +4,6 @@
 4. conversation time series data
 5. WEB-SOCKET
 6. default bot reply
-7. graphana and prometheus
+7. store answered query in mongo db which is sent from manual answer service
+8. graphana and prometheus
 
